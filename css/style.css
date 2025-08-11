@@ -1,0 +1,256 @@
+@charset "UTF-8";
+
+body{
+    font-family:"Noto Sans", "Noto Sans JP", sans-serif;
+    overflow-y:auto ;
+}
+*{
+    /* outline:1px solid red; */
+
+}
+img{
+    width: 100%;
+}
+li{
+    list-style-type: none;
+}
+a{
+    color:#333333;
+    text-decoration:none;
+}
+.wrapper{
+    max-width:1170px;
+    padding:0 16px;
+    /* margin:0 auto; */
+}
+.container{
+    margin:0 auto;
+    max-width: 1170px;
+}
+h4{
+    font-size:16px;
+}
+.btn{
+    text-align:center;
+}
+.read-more {
+    display:inline-block;
+    font-size:13px;
+    margin:20px 0;
+    position:relative;
+}
+.read-more::after {
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    height:1px;
+    width: 100%;
+    background-color: #333333;
+}
+
+
+/* Header */
+header {
+    z-index:10;
+    width: 100%;
+    background-color: #FFFFFF;
+    position:sticky;
+    top:0;
+    left:0;
+    margin:0 0 40px;
+    
+}
+header h1 {
+    justify-content: left;
+    align-content: center;
+    height: 70px;
+    width: 180px;
+    padding-left:16px;
+    margin:0 auto;
+}
+header .menu {
+    background-color: #333333;
+}
+header .menu ul {
+    margin-left:16px;
+    max-width: 1170px;
+    /* padding-left: 2%; */
+    text-align:center;
+    /* margin-left:2%; */
+    height: 40px;
+    display:flex;
+    align-items:center;
+}
+header .menu ul li{
+    color:white;
+    font-size:13px;
+    font-weight:400;
+    padding-right:60px;
+}
+/* Main */
+/* Pick up */
+main{
+    padding-bottom:50px;
+}
+main .pick-ups {
+    display: flex;
+    gap:15px;
+}
+/* Main Contents */
+main .contents{
+    display:flex;   
+}
+main .left {
+    display:flex;
+    flex-direction: column;
+    width: 64%;
+}
+main .left .thumbnail{
+    padding-top:20px
+}
+main .right {
+    display:flex;
+    flex-direction: column;
+    width: 36%;
+    /* padding-inline:4%; */
+}
+main .mains .date,
+main .mains .category{
+    /* border:1px solid red; */
+    padding-right:20px;
+    font-size:12px;
+}
+main .mains p{
+    margin:0 10%;
+    font-size:16px;
+}
+/* Profile */
+main .profile div{
+    width: 130px;
+    /* text-align : center; */
+    margin:0 auto;
+}
+main .profile img{
+    border-radius:50%;
+}
+main .right h4{
+    padding:40px 0 30px;
+    text-align:center;
+}
+main .right p{
+    font-size:14px;
+    width: 100%;
+}
+main .right a{
+    font-size:14px;
+}
+/* Ranking */
+main .right .ranking li{
+    padding-bottom:50px;
+}
+
+/* Archives */
+main .archives{
+    margin-bottom:150px;
+}
+main .archives li{
+    display:block;
+    padding:18px 0 18px 15px ;
+    border-top:1px solid #333333;
+}
+main .archives li:last-of-type {
+    border-bottom:1px solid #333333;
+}
+
+/* Footer */
+footer{
+    background-color: #F7F7F7;
+    padding:0 2%;
+    /* text-align:center; */
+
+}
+.footer1 {
+    margin:0 auto;
+    /* margin:0 2%; */
+    display:flex;
+}
+.footer1 div{
+    width:calc(100%/3);
+    margin:0 2%;
+}
+footer h4{
+    padding:54px 0 36px;
+}
+.footer1 .about p{
+    font-size:15px;
+    padding-bottom:50px;
+    padding-bottom:50px;
+}
+.footer1 .about dl{
+    align-items:center;
+    display:flex;
+    flex-wrap:wrap;
+}
+.footer1 .about dt{
+    width: 10%;
+}
+.footer1 .about dd{
+    width: 90%;
+}
+.footer1 .about .arrow{
+    width: 0;
+    height: 0;
+    border-style:solid;
+    border-color:transparent transparent transparent #333333;
+    border-width: 5px 0 5px 8.66px;
+}
+.footer1 .menu li{
+    font-size:14px;
+    padding:12px;
+    border-top:1px solid #333333;
+}
+.footer1 .menu li:last-of-type{
+    border-bottom:1px solid #333333;
+}
+footer .copyright{
+    margin-top: 100px;
+    text-align:center;
+}
+footer .copyright p{
+    font-size:12px;
+}
+
+/* Responsive */
+@media (max-width:767px){
+    main .pick-ups {
+        /* display:flex; */
+        flex-direction:column;
+        margin:0 0 100px;
+    }
+    main .pick-ups li{
+        width: 100%;
+    }
+    main .contents{
+        flex-direction:column;
+    }
+    main .left{
+        padding-bottom:50px;
+    }
+    main .left,
+    main .right {
+    width: 100%;
+    }
+    
+    .footer1 {
+        flex-direction:column;
+    }
+    .footer1 div{
+        width:100%;
+        /* margin:0 2%; */
+    }
+    .footer1 .about p{
+        font-size:14px;
+    }
+
+}
